@@ -48,16 +48,3 @@
 ## 许可
 
 MIT
-
-内容由AI生成
-
----
-AIGC:
-  Label: "1"
-  ContentProducer: 001191340100MA8QP9WJ5400000
-  ProduceID: 8ba9dc6e-b8af-445f-97af-92857668b2bd:6c79365a-c2c7-4c3f-bdab-12f0c4613b4e
-  ReservedCode1: ""
-  ContentPropagator: 001191340100MA8QP9WJ5400000
-  PropagateID: 8ba9dc6e-b8af-445f-97af-92857668b2bd:6c79365a-c2c7-4c3f-bdab-12f0c4613b4e
-  ReservedCode2: ""
----
